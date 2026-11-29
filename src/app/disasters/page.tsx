@@ -24,8 +24,8 @@ export default function EntityListPage() {
         </h1>
         <p className="mt-4 max-w-[60ch] text-ink-soft">
           All {entities.length} {ENTITY.plural} recorded so far — what the banner says, what the hazard does to the map, and where to stand.
-          Ones without a screenshot yet are still fully documented. Looking for codes, maps and the basics? Start at the{" "}
-          <Link href="/" className="text-link">{GAME.name} home page</Link>.
+          Ones without a screenshot yet are still fully documented. This page is only the disaster list. For codes, maps and the basics, start at the{" "}
+          <Link href="/" className="text-link">{GAME.name} wiki home page</Link>.
         </p>
       </header>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

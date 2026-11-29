@@ -24,7 +24,7 @@ export default function GuidePage() {
         </p>
         <p className="mt-3 max-w-[60ch] text-ink-soft">
           Looking for the full {GAME.name} Roblox wiki? Every disaster, map, badge and shop item is on the{" "}
-          <a href="/" className="text-link">wiki home page</a>.
+          <a href="/" className="text-link">{GAME.name} Roblox wiki home page</a>.
         </p>
       </header>
       <div className="grid max-w-3xl gap-10">
