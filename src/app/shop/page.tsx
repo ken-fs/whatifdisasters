@@ -17,7 +17,7 @@ type Item = { id: number; name: string; price: number; description: string };
 
 const passes: Item[] = [...shop.gamePasses].sort((a, b) => a.price - b.price);
 const gifts = shop.products.filter((p) => p.name.startsWith("Gift:"));
-const products: Item[] = shop.products.filter((p) => !p.name.startsWith("Gift:") && p.name && p.name !== "None");
+const products = shop.products.filter((p) => !p.name.startsWith("Gift:") && p.name && p.name !== "None") as Item[];
 
 const GROUPS: { key: string; title: string; note: string; match: RegExp }[] = [
   { key: "credits", title: "Credit packs", note: "Credits are what you spend in The Vault. Bigger packs give more per Robux.", match: /Credits/ },

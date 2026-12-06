@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-06",
   "universeId": 10769484703,
   "gamePasses": [
     {
@@ -9,10 +9,10 @@
       "description": "Jump higher and fall slower"
     },
     {
-      "id": 2012762323,
-      "name": "VIP",
-      "price": 299,
-      "description": "+100% credits every round\r\n+50% XP gain\r\n+ VIP Title"
+      "id": 2053235983,
+      "name": "+2 Cosmetic Slots",
+      "price": 149,
+      "description": "Carry 2 more cosmetics at once! Cosmetics are not GEAR: they're just for looks and don't help you survive."
     },
     {
       "id": 2014700328,
@@ -21,10 +21,10 @@
       "description": "Play music for everyone to hear!"
     },
     {
-      "id": 2053235983,
-      "name": "+2 Cosmetic Slots",
-      "price": 149,
-      "description": "Carry 2 more cosmetics at once! Cosmetics are not GEAR: they're just for looks and don't help you survive."
+      "id": 2012762323,
+      "name": "VIP",
+      "price": 299,
+      "description": "+100% credits every round\r\n+50% XP gain\r\n+ VIP Title"
     }
   ],
   "products": [
@@ -314,6 +314,111 @@
       "price": 99,
       "description": "A gift for another player: the Harvest Membership until the event ends.",
       "added": "2026-11-03"
+    },
+    {
+      "id": 3736764741,
+      "name": "Prestige Reroll",
+      "price": 25,
+      "description": "Swap one prestige challenge for a new one.",
+      "added": "2026-11-27"
+    },
+    {
+      "id": 3737730976,
+      "name": "WINTER CRATE",
+      "price": 39,
+      "description": "One opening of the Winter Crate.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3737730980,
+      "name": "WINTER CRATE x3",
+      "price": 117,
+      "description": "3 openings of the Winter Crate at once.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3737730984,
+      "name": "WINTER CRATE x5",
+      "price": 195,
+      "description": "5 openings of the Winter Crate at once.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3737730989,
+      "name": "WINTER CRATE x10",
+      "price": 390,
+      "description": "10 openings of the Winter Crate at once.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3737730990,
+      "name": "WINTER VIP",
+      "price": 49,
+      "description": "+50% snowflakes from rounds until the winter event ends.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3737730992,
+      "name": "WINTER VIP UPGRADE",
+      "price": 149,
+      "description": "+75% snowflakes, 2,000 snowflakes now, the Snow Cloud and a title.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3737730995,
+      "name": "WINTER CATCH UP",
+      "price": 29,
+      "description": "Claim one missed daily reward.",
+      "added": "2026-11-30"
+    },
+    {
+      "id": 3738023738,
+      "name": "Gift: Winter Crate",
+      "price": 39,
+      "description": "A gift for another player: one opening of the Winter Crate.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": 3738023747,
+      "name": "Gift: Winter Crate x3",
+      "price": 117,
+      "description": "A gift for another player: 3 openings of the Winter Crate.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": 3738023753,
+      "name": "Gift: Winter Crate x5",
+      "price": 195,
+      "description": "A gift for another player: 5 openings of the Winter Crate.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": 3738023757,
+      "name": "Gift: Winter Crate x10",
+      "price": 390,
+      "description": "A gift for another player: 10 openings of the Winter Crate.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": 3738023764,
+      "name": "Gift: Winter VIP",
+      "price": null,
+      "description": "A gift for another player: Winter VIP until the event ends.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": 3738023772,
+      "name": "Gift: Winter VIP Upgrade",
+      "price": 149,
+      "description": "A gift for another player: the Winter VIP Upgrade.",
+      "added": "2026-12-01"
+    },
+    {
+      "id": 3738023873,
+      "name": "Winter VIP Gift",
+      "price": 49,
+      "description": "A gift for another player: Winter VIP until the event ends.",
+      "added": "2026-12-01"
     }
   ]
 }
